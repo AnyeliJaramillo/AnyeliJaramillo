@@ -20,7 +20,7 @@
 
 <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,laravel,nodejs,express,mongodb,mysql,php,js,ts,java,python,git,github,vscode,html,css,tailwind,aws" />
+   
   </a>
 </p>
 
@@ -44,7 +44,6 @@ Academic platform developed with Laravel and MySQL for student management, Saber
 </p>
 
 <a href="https://valor-agregado-laravel-production.up.railway.app/estudiantes/gestion">
-<img src="https://img.shields.io/badge/View_Project-FF2D20?style=for-the-badge&logo=laravel&logoColor=white"/>
 </a>
 
 </td>
@@ -60,7 +59,6 @@ Task and project management platform with roles, dashboards, priorities, reports
 </p>
 
 <a href="https://todo-app-front-three.vercel.app/login">
-<img src="https://img.shields.io/badge/View_Project-111827?style=for-the-badge&logo=angular&logoColor=white"/>
 </a>
 
 </td>
